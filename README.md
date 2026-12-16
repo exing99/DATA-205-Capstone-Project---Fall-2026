@@ -5,4 +5,6 @@ Capstone project repository for DATA 205.
 
 ##Student Name: Evan Xing
 
-##Project Overview: Project aims to Predict Adverse Event Seriousness Probability and classify the probability into two binary classes: Serious and Not Serious with official drug classifications from RXNorm and RXClass.
+##Project Overview: Project aims to Predict Adverse Event Seriousness Probability and classify the probability into two binary classes: Serious and Not Serious with official drug classifications from RXNorm and RXClass. 
+
+##Models Evaluated: KNN, QDA, KDA, Logistic Regression, and Random Forest.
